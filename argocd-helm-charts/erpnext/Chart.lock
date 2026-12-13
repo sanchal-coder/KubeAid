@@ -1,6 +1,6 @@
 dependencies:
 - name: erpnext
   repository: https://helm.erpnext.com
-  version: 8.0.94
-digest: sha256:a25cf9529c521a8b1a3e1b57910e1cd42f659232644106f3af2d34e8be618a19
-generated: "2026-11-29T11:21:45.861930432Z"
+  version: 8.0.96
+digest: sha256:428eb243845787e914f654ac69c3dc873878989f0162af752111bb0440b33671
+generated: "2026-12-13T17:06:32.83747951Z"

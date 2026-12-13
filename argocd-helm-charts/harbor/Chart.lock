@@ -1,9 +1,9 @@
 dependencies:
 - name: harbor
   repository: https://helm.goharbor.io
-  version: 1.19.4
+  version: 1.20.0
 - name: kubeaid-addons
   repository: file://../kubeaid-addons
   version: 1.1.0
-digest: sha256:d333b65ec294dd9393171a1be9715c22daccc5bfebdb11119034986c57612fec
-generated: "2026-10-18T07:42:11.940468765Z"
+digest: sha256:b302584dc171a6fb7a3b1c763a4a18e06f1857a856a53b70b97361f650c170bb
+generated: "2026-12-13T17:08:32.921101918Z"

@@ -1,6 +1,6 @@
 dependencies:
 - name: aws-ebs-csi-driver
   repository: https://kubernetes-sigs.github.io/aws-ebs-csi-driver
-  version: 2.68.1
-digest: sha256:cc9c7fda7c048917a08d65ce1240000e3375671f4ced90cdb6955186c5eed643
-generated: "2026-11-22T10:36:44.826417748Z"
+  version: 2.70.0
+digest: sha256:eb454bc82612cec9c5bf68d6ca1b04ada5aca2a0d890dcfdb2d01555574532c1
+generated: "2026-12-13T17:06:02.451494512Z"

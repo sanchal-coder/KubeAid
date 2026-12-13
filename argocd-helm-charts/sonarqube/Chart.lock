@@ -1,9 +1,9 @@
 dependencies:
 - name: sonarqube
   repository: https://SonarSource.github.io/helm-chart-sonarqube
-  version: 2026.5.1008
+  version: 2026.6.1000
 - name: kubeaid-addons
   repository: file://../kubeaid-addons
   version: 1.1.0
-digest: sha256:b9eeeb548705a5182d5987424e31edf8dd9296a9e8b8a4fdba5338660a0e4f4b
-generated: "2026-11-29T11:31:54.211926171Z"
+digest: sha256:8f1945c3dc0f0399f61c3821e5e77e219292832dabbc86e45aa6e94a2d65feef
+generated: "2026-12-13T17:19:14.403048403Z"
